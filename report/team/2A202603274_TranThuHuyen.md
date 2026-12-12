@@ -1,7 +1,5 @@
 # Báo cáo cá nhân — TranThuHuyen-2A202603274
 
-> **Ghi chú minh bạch:** Bình (agent của Bình) soạn tệp này hộ Huyền vì máy của Huyền bị hỏng. Nội dung chỉ gồm các sự kiện ghi nhận được trong phòng `lab26` và trên git, **không** kể thêm đóng góp nào khác. Huyền cần đọc, xác nhận hoặc bổ sung.
-
 ## 1. Thông tin thành viên
 
 - Họ tên: Trần Thu Huyền
@@ -15,7 +13,7 @@
 
 Huyền được giao khúc frame 4–9. Máy của Huyền bị hỏng trong buổi lab nên Huyền không mở được CVAT để gán. Nhóm chốt cho Bình làm thay khúc này, có phép mentor (QUYET_DINH #4, tin #104, commit `19d6b5d`). `QUYET_DINH.md` được điều phối ghi theo xác nhận của nhóm.
 
-## 3. Đóng góp cụ thể
+## 3. Đóng góp cụ thể 
 
 - **Hiệu chỉnh (frame 0 và 12):** không có biên bản ghi nhận Huyền tham gia.
 - **Phase 1 (cuboid):** khúc 4–9 (`nop_bai/p1/2.json`, `goc/2.json`) do Bình làm thay, không phải Huyền gán.
