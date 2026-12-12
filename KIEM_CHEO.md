@@ -11,3 +11,4 @@
 | 1 | Ngọc (STT 3) ↔ Bình (STT 4) | 15–16 | Ped x6,4 y−1,7 (f15, f16); x12,1 y5,4; x24,8 y−13,1 | cột mảnh cao >2,2 m; điểm chỉ ở 1,85–2,1 m (tán cây); dẹt 0,2 m cao 1,1 m | có: xóa 4 khối, xuất lại 4.json |
 | 1 | Ngọc (STT 3) → Bình (STT 4) | 15 | Ped x31,0 y−4,9; x31,1 y−4,2 | Bình thiếu (cột người cao 1,7 m) | có: thêm, xuất lại 4.json |
 | 1 | Bình (STT 4) → Ngọc (STT 3) | 15 | 5 Ped x≈16 y−4,9..−8,0; Ped x24,3 y9,3 | Ngọc thiếu cụm người thật; khối x24,3 là cột thấp 0,2 m cao 1,07 m | có: đồng bộ 5 cuboid đã đối chiếu từ bản STT 4 và bỏ khối cột trong 3.json, giữ bản gốc |
+| 2 | Ngọc xác nhận rà Job #11 | 0–4 và 9–15 | Track STT 1 và 3 | Bản gộp hỗ trợ theo tọa độ từ cuboid Phase 1 và gid bàn giao #123 | có: kiểm tra gid không trùng trong cùng frame, 2 chỗ Car/Cyclist khác lớp giữ ID riêng, chờ file STT 2/4 để kiểm chéo nhóm |
